@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>SobatSign — Tanda Tangan Dokumen Online</title>
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<div class="blob b1"></div>
+<div class="blob b2"></div>
+
+<header class="topbar">
+  <div class="topbar-in">
+    <div class="logo">
+      <span class="mark">✒️</span>
+      <div>SobatSign <small>Tanda tangan dokumen,Mudah, dan Cepat</small></div>
+    </div>
+    <span class="badge-pill" id="modeBadge">Admin</span>
+  </div>
+</header>
+
+<main id="app"></main>
+
+<div class="toast" id="toast"></div>
+
+<footer>
+  Dibuat dengan <span class="heart">🧡</span> Reysaki Digital Creatio · SobatSign 🐱
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/pdf-lib@1.17.1/dist/pdf-lib.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/signature_pad@4.1.7/dist/signature_pad.umd.min.js"></script>
+<!-- File punya kamu (urutan penting: config dulu, baru app) -->
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
